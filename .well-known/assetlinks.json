@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.viisi",
+      "sha256_cert_fingerprints": [
+        "27:8C:6E:E9:24:67:5B:86:01:6C:3C:DD:E4:14:5E:EB:12:D0:F0:75:1D:CC:91:68:D4:57:69:73:DD:0A:0C:92"
+      ]
+    }
+  }
+]
