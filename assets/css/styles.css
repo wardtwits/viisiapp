@@ -324,8 +324,8 @@ a.appleDownload {
   font-size: 1rem;
 }
 
-.version3-callout .version3-callout-label {
-  margin: 0 0 0.75rem;
+.version3-label .version3-callout-label {
+  margin: 1rem 0 0;
   color: var(--neon-teal);
   font-size: 0.7rem;
   font-weight: 800;
